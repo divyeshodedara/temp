@@ -1,6 +1,10 @@
 <<<<<<< HEAD
 f1 changed by master main
 =======
+<<<<<<< HEAD
 this is f1 changes by slave 
+=======
+this is f1 changes by slave secondary
+>>>>>>> slave
 >>>>>>> slave
 
